@@ -1,0 +1,40 @@
+.cinema-nav-icon {
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.cinema-nav-links li {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .cinema-nav-brand {
+    font-size: var(--font-size-lg);
+  }
+  
+  .cinema-nav-links {
+    gap: 0.5rem;
+  }
+  
+  .cinema-nav-link {
+    font-size: var(--font-size-sm);
+    display: flex;
+    align-items: center;
+  }
+  
+  .cinema-nav-icon {
+    margin-right: 0.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cinema-nav-links .cinema-nav-link span:not(.cinema-nav-icon) {
+    display: none;
+  }
+  
+  .cinema-nav-icon {
+    margin-right: 0;
+    font-size: 1.2rem;
+  }
+}

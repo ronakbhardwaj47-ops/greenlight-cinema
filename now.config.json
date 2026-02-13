@@ -1,0 +1,6 @@
+{
+  "scope": "x_clte2_cinema_app",
+  "scopeId": "148c6399ebc732902448ff7bcad0cd63",
+  "name": "Cinema app",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
